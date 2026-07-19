@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # X (Twitter) Clone — Tailwind CSS
 
 A responsive front-end clone of the X (formerly Twitter) home page, built with plain HTML and styled entirely with Tailwind CSS. The project recreates the familiar three-column layout — sidebar navigation, main feed, and trends panel — with a dark theme that closely mirrors the real X UI.
@@ -75,3 +76,6 @@ Vite will start a local server (default `http://localhost:5173`) serving `index.
 ## License
 
 ISC
+=======
+# Projects
+>>>>>>> e3127e51364350a3b9d2d5c76589160a5750ec61
